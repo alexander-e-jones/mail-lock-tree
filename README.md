@@ -1,0 +1,1 @@
+Postgres CTE query tracing lock wait trees for email header ingestion workers fed via clipboard pipe. Emits compact JSON while deduping adjacent edges.
